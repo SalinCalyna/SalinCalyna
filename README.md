@@ -1,36 +1,62 @@
+<p><img src="assets/banner.svg" alt="Salinthip Keereerat. IoT networks, reliable routing, simulation. College of Computing, Prince of Songkla University, Phuket Campus, Thailand" width="100%"></p>
+
+## About me
+
+I am Salinthip. My thesis research is in computer networks, at the College of Computing, Prince of Songkla University, Phuket Campus. I simulate wireless sensor networks to find out where they lose data and how better routing can prevent it.
+
+I am applying for a master's degree, where I want to keep working on dependable IoT networks. Alongside research, I have worked on applied cryptography and full-stack web development.
+
+**Research interests:** IoT and wireless mesh networks, reliable routing, network simulation, reproducible experiments
+
+## Thesis: keeping IoT networks reliable
+
+**[Analysis of Gateway-Centric IoT Wireless Mesh Networks Using NS-3](https://github.com/SalinCalyna/-iot-network-performance-ns3)**
+
+**The problem.** In many IoT systems, every sensor sends its data to one gateway by passing it through other sensors. A few unreliable relays can break the whole network.
+
+**What I did.** I used the ns-3 simulator to compare routing methods on Wi-Fi 6 networks, giving each method the same sensor positions, traffic and unreliable relays.
+
+**What I found.** Risk-aware routing, which steers around unreliable relays, kept delivering almost every packet while static routing lost nearly a quarter.
+
 <p>
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
-  <img src="assets/banner-light.svg" alt="Salinthip Keereerat, College of Computing, Prince of Songkla University, Phuket Campus" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/delivery-dark.svg">
+  <img src="assets/delivery-light.svg" alt="Line chart. With three high-risk relays, risk-aware routing delivers 99.5% of packets and static routing delivers 76.3%." width="100%">
 </picture>
 </p>
 
-I study why multi-hop IoT networks lose packets, and how routing can steer traffic around unreliable relays. My thesis research is at the College of Computing, Prince of Songkla University, Phuket Campus. I am applying to master's programmes to continue in this area.
+- With three high-risk relays, the gain over static routing was **23.18 percentage points** (95% CI 19.81 to 26.54). The standard protocols OLSR and AODV delivered 93.9% and 94.5%.
+- The cost was small: 95th-percentile delay rose by 4.1 to 9.1 ms.
+- This is a best case, because the simulated router knows exactly which relays are risky.
+- In a separate IEEE 802.11b study, I traced most of the unexplained packet loss to a simulation artifact in address resolution (ARP), then re-ran the core experiments without it.
 
-**Research interests:** IoT and wireless mesh networks · reliable routing · network simulation · reproducible experiments
+**[Open the interactive dashboard](https://salincalyna.github.io/-iot-network-performance-ns3/site/index.html)** or read the [methodology](https://github.com/SalinCalyna/-iot-network-performance-ns3#methodology) and [limitations](https://github.com/SalinCalyna/-iot-network-performance-ns3#limitations).
 
-## Thesis research
+## Other projects
 
-### [Analysis of Gateway-Centric IoT Wireless Mesh Networks Using NS-3](https://github.com/SalinCalyna/-iot-network-performance-ns3)
+### [Computer Security Labs](https://github.com/SalinCalyna/Com-Security)
 
-| Question | What I found in simulation |
+Python solutions to cryptography challenges, from classical ciphers to modern ones. They include breaking a reused one-time pad, detecting repeated blocks in AES-ECB, a meet-in-the-middle attack on double DES, and message authentication with HMAC and AES-GCM.
+
+`Python` `PyCryptodome` `pwntools`
+
+### [Meo Tailtreats](https://github.com/SalinCalyna/meo-tailtreats)
+
+An online pet shop with product search, a shopping cart, an admin page for managing products, and user accounts with hashed passwords.
+
+`Next.js` `TypeScript` `Prisma` `SQLite` `Tailwind CSS`
+
+### [Salina Tarot](https://github.com/SalinCalyna/Salina-Tarot)
+
+An illustrated tarot web app in Thai, French and Turkish, with a 78-card deck, a daily card and a saved reading history. [Try it in your browser](https://salincalyna.github.io/Salina-Tarot/).
+
+`JavaScript` `HTML` `CSS` `SVG`
+
+## Skills
+
+| Area | Tools and methods |
 |---|---|
-| Can routing avoid unreliable relays? | With 3 high-risk relays among 30 sensors, risk-aware routing raised packet delivery by **23.18 percentage points** over static routing (10 seeds, 95% CI 19.81 to 26.54). |
-| What does avoiding them cost? | 95th-percentile delay rose by 4.1 to 9.1 ms with 1 to 3 high-risk relays. |
-| Why were 802.11b packets disappearing? | Most of the unexplained loss came from an ARP artifact. I re-ran the core experiments with it removed. |
-
-The risk-aware result is an upper bound, because the router knows each relay's risk exactly. The repository documents this and the other limitations.
-
-**[Explore the live dashboard](https://salincalyna.github.io/-iot-network-performance-ns3/site/index.html)** · [Methodology](https://github.com/SalinCalyna/-iot-network-performance-ns3#methodology) · [Reproducibility](https://github.com/SalinCalyna/-iot-network-performance-ns3#reproducibility)
-
-## Methods and tools
-
-- **Simulation:** ns-3, C++, IEEE 802.11b, Wi-Fi 6, AODV, OLSR
-- **Analysis:** Python, pandas, Matplotlib, matched-seed comparisons, confidence intervals
-- **Web:** TypeScript, Next.js, JavaScript, Flask, Prisma
-
-## Other work
-
-- **[Computer Security Labs](https://github.com/SalinCalyna/Com-Security):** Python coursework on block ciphers, hashing and message authentication.
-- **[Meo Tailtreats](https://github.com/SalinCalyna/meo-tailtreats):** a pet shop web app with product pages, a cart and login, built with Next.js and Prisma.
-- **[Salina Tarot](https://github.com/SalinCalyna/Salina-Tarot):** a Thai and French tarot web app. [Try it](https://salincalyna.github.io/Salina-Tarot/).
+| Network simulation | ns-3, C++, Wi-Fi 6, IEEE 802.11b, AODV, OLSR |
+| Data analysis | Python, pandas, Matplotlib, paired comparisons, confidence intervals |
+| Security | Block ciphers, hashing, message authentication |
+| Web development | TypeScript, JavaScript, Next.js, Flask, Prisma |
