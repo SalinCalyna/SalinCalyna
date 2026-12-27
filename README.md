@@ -1,4 +1,6 @@
-<p><img src="assets/banner.svg" alt="Salinthip Keereerat. IoT networks, reliable routing, simulation. College of Computing, Prince of Songkla University, Phuket Campus, Thailand" width="100%"></p>
+<p><img src="assets/banner.svg" alt="Salinthip Keereerat. IoT networks, reliable routing, simulation. College of Computing, Prince of Songkla University, Phuket Campus, Thailand. Animation: one duck takes a safe route across a network and gets home, another swims into a risky relay and disappears." width="100%"></p>
+
+<p align="center"><em>My thesis in one picture: each duck is a data packet. The one that steers around the unreliable relays (orange) gets home.</em></p>
 
 ## About me
 
