@@ -6,7 +6,7 @@
 
 I am Salinthip. My thesis research is in computer networks, at the College of Computing, Prince of Songkla University, Phuket Campus. I simulate wireless sensor networks to find out where they lose data and how better routing can prevent it.
 
-I am applying for a master's degree, where I want to keep working on dependable IoT networks. Alongside research, I have worked on applied cryptography and full-stack web development.
+I am applying for a master's degree, where I want to keep working on dependable IoT networks. Alongside research, I have worked on applied cryptography and web development, including a live website for a local business.
 
 **Research interests:** IoT and wireless mesh networks, reliable routing, network simulation, reproducible experiments
 
@@ -35,6 +35,12 @@ I am applying for a master's degree, where I want to keep working on dependable 
 **[Open the interactive dashboard](https://salincalyna.github.io/-iot-network-performance-ns3/site/index.html)** or read the [methodology](https://github.com/SalinCalyna/-iot-network-performance-ns3#methodology) and [limitations](https://github.com/SalinCalyna/-iot-network-performance-ns3#limitations).
 
 ## Other projects
+
+### [Chairoj Used Car](https://github.com/chairojusecar/chairojusecar.github.io)
+
+A live website I built for a used car and motorcycle shop in Songkhla, Thailand. Customers can browse the cars in stock, estimate loan payments, read buying and registration guides, and message the shop. It works in Thai, English, Chinese and Malay, in both Latin and Jawi script. The shop's details and car listings are edited in a single file, and a script generates a searchable page for each car. [Visit the website](https://chairojusecar.github.io/).
+
+`JavaScript` `HTML` `CSS` `Node.js` `GitHub Pages`
 
 ### [Computer Security Labs](https://github.com/SalinCalyna/Com-Security)
 
